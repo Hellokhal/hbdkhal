@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         LOADING / OPENING SCREEN
+    ========================== -->
+
+    <div class="opening-screen" id="openingScreen">
+
+        <div class="opening-glow"></div>
+
+        <div class="opening-content">
+
+            <div class="mini-stars">
+                ✦　✧　✦
+            </div>
+
+            <p class="opening-small">
+                A little something
+                made just for you
+            </p>
+
+            <div class="gift-box" id="giftBox">
+
+                <div class="gift-lid"></div>
+
+                <div class="gift-body"></div>
+
+                <div class="gift-ribbon vertical"></div>
+
+                <div class="gift-ribbon horizontal"></div>
+
+            </div>
+
+            <h1>
+                There's a little
+                <span>surprise</span>
+                for you...
+            </h1>
+
+            <button
+                class="open-button"
+                onclick="openBirthday()"
+            >
+                Open My Gift
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         MAIN WEBSITE
+    ========================== -->
+
+    <main id="mainContent">
+
+
+        <!-- FLOATING DECORATIONS -->
+
+        <div class="floating-decoration heart-1">♡</div>
+        <div class="floating-decoration heart-2">♡</div>
+        <div class="floating-decoration flower-1">✿</div>
+        <div class="floating-decoration flower-2">❀</div>
+
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero">
+
+            <div class="hero-glow glow-one"></div>
+            <div class="hero-glow glow-two"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-top">
+                    <span>✦</span>
+                    <p>Today is your special day</p>
+                    <span>✦</span>
+                </div>
+
+                <p class="hello">
+                    Happy Birthday,
+                </p>
+
+                <h1 class="birthday-name">
+                    
+                    <span>Khalilah Putri Septiani</span>
+                </h1>
+
+                <div class="underline"></div>
+
+                <p class="hero-description">
+                    Semoga hari ini dipenuhi dengan
+                    senyum, kebahagiaan,
+                    dan segala hal indah yang kamu layak dapatkan.
+                </p>
+
+                <button
+                    class="scroll-button"
+                    onclick="goToMessage()"
+                >
+                    <span>Scroll to explore</span>
+                </button>
+
+            </div>
+
+            <div class="hero-bottom-text">
+                <span>2026</span>
+                <span>♡</span>
+                <span>A special celebration</span>
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             BIRTHDAY CARD
+        ========================== -->
+
+        <section class="birthday-section" id="message">
+
+            <div class="section-number">
+                01
+            </div>
+
+            <div class="birthday-card">
+
+                <div class="card-decoration top-left">
+                    ✿
+                </div>
+
+                <div class="card-decoration bottom-right">
+                    ❀
+                </div>
+
+                <div class="card-icon">
+                    📩
+                </div>
+
+                <p class="card-label">
+                    A little letter
+                </p>
+
+                <h2>
+                    For someone
+                    <span>special.</span>
+                </h2>
+
+                <div class="divider">
+                    <span>Ⰶ</span>
+                </div>
+
+                <div class="letter">
+
+                    <p>
+                        Hari ini bukan hanya tentang bertambahnya
+                        usia, tapi juga tentang merayakan
+                        seseorang yang begitu berharga.
+                    </p>
+
+                    <p>
+                        Semoga di usia yang baru ini,
+                        kamu menemukan lebih banyak alasan
+                        untuk tersenyum, lebih banyak hal
+                        untuk disyukuri, dan lebih banyak
+                        mimpi yang menjadi nyata.
+                    </p>
+
+                    <p>
+                        Jangan pernah lupa bahwa kamu
+                        adalah seseorang yang berharga.
+                        Tetaplah menjadi dirimu sendiri,
+                        karena dunia membutuhkan versi
+                        terbaik dari dirimu.
+                    </p>
+
+                    <div class="signature">
+                        <span></span>
+                        <strong>Someone who cares</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PHOTO SECTION
+        ========================== -->
+
+        <section class="memories-section">
+
+            <div class="section-number">
+                02
+            </div>
+
+            <div class="section-title">
+
+                <p>
+                    LITTLE MEMORIES
+                </p>
+
+                <h2>
+                    Moments worth
+                    <span>remembering.</span>
+                </h2>
+
+                <div class="title-line"></div>
+
+            </div>
+
+            <div class="photo-grid">
+
+                <div class="memory-card memory-big">
+
+                    <img src="5.jpeg" alt="Foto kenangan">
+
+                    <div class="photo-overlay"></div>
+
+                    <div class="photo-number">
+                        01
+                    </div>
+
+                </div>
+
+                <div class="memory-card memory-big">
+
+                    <img src="1.jpeg" alt="Foto kenangan">
+
+                    <div class="photo-overlay"></div>
+
+                    <div class="photo-number">
+                        02
+                    </div>
+
+                </div>
+
+
+                <div class="memory-card memory-big">
+
+                    <img src="2.jpeg" alt="Foto kenangan">
+
+                    <div class="photo-overlay"></div>
+
+                    <div class="photo-number">
+                        03
+                    </div>
+
+                </div>
+
+
+                <div class="memory-card memory-big">
+
+                    <img src="3.jpeg" alt="Foto kenangan">
+
+                    <div class="photo-overlay"></div>
+
+                    <div class="photo-number">
+                        04
+                    </div>
+
+                </div>
+
+
+                <div class="memory-card memory-big">
+
+                    <img src="4.jpeg" alt="Foto kenangan">
+
+                    <div class="photo-overlay"></div>
+
+                    <div class="photo-number">
+                        05
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+            MAKE A WISH
+        ========================= -->
+
+        <section class="cake-section">
+
+            <div class="cake-glow"></div>
+
+            <div class="cake-content">
+
+                <p class="cake-label">
+                    Make a wish
+                </p>
+
+                <h2>
+                    Something special
+                    <span>for you.</span>
+                </h2>
+
+                <!-- =========================
+                    CAKE
+                ========================== -->
+
+                <div class="cake">
+
+                    <div class="flame flame-one"></div>
+                    <div class="flame flame-two"></div>
+                    <div class="flame flame-three"></div>
+
+                    <div class="candle candle-one"></div>
+                    <div class="candle candle-two"></div>
+                    <div class="candle candle-three"></div>
+
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+
+                </div>
+
+
+                <!-- =========================
+                    MAKE WISH BUTTON
+                ========================== -->
+
+                <button
+                    type="button"
+                    class="wish-button"
+                    onclick="openWishLetter()"
+                >
+                    Make a Wish ✨
+                </button>
+
+            </div>
+
+
+            <!-- =========================
+                WISH OVERLAY
+                DILETAKKAN DI LUAR
+                .cake-content
+            ========================== -->
+
+            <div
+                class="wish-overlay"
+                id="wishOverlay"
+            >
+
+                <div
+                    class="wish-letter"
+                    id="wishLetter"
+                >
+
+                    <!-- =========================
+                        CLOSE BUTTON
+                    ========================== -->
+
+                    <button
+                        type="button"
+                        class="wish-close"
+                        onclick="closeWishLetter()"
+                        aria-label="Close"
+                    >
+                        ×
+                    </button>
+
+
+                    <!-- =========================
+                        ENVELOPE FLAP
+                    ========================== -->
+
+                    <div class="letter-flap"></div>
+
+
+                    <!-- =========================
+                        LETTER PAPER
+                    ========================== -->
+
+                    <div class="letter-paper">
+
+                        <div class="letter-header">
+
+                            <span>♡</span>
+
+                            <p>
+                                A little wish
+                            </p>
+
+                            <span>♡</span>
+
+                        </div>
+
+
+                        <p class="letter-intro">
+                            Write something you wish for
+                            this year...
+                        </p>
+
+
+                        <textarea
+                            id="wishInput"
+                            maxlength="250"
+                            placeholder="Write your wish here..."
+                        ></textarea>
+
+
+                        <div class="letter-footer">
+
+                            <span id="characterCount">
+                                0 / 250
+                            </span>
+
+                            <button
+                                type="button"
+                                id="sendWishButton"
+                                class="send-wish-button"
+                                onclick="sendWish()"
+                            >
+                                Send Wish
+                                <span>♡</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FINAL SURPRISE
+        ========================== -->
+
+        <section class="final-section">
+
+            <div class="final-content">
+
+                <div class="final-heart">
+                    .⋅˚₊‧ 🜲 ‧₊˚ ⋅
+                </div>
+
+                <p>
+                    ONE LAST THING
+                </p>
+
+                <h2>
+                    You deserve
+                    <span>all the happiness.</span>
+                </h2>
+
+                <p class="final-description">
+                    Terima kasih sudah menjadi seseorang
+                    yang begitu spesial.
+                    Semoga perjalananmu ke depan
+                    dipenuhi hal-hal indah.
+                </p>
+
+                <button
+                    class="surprise-button"
+                    onclick="finalSurprise()"
+                >
+                    One Last Surprise
+                    <span>✦</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+
+        <footer>
+
+            <div class="footer-symbol">
+                ────۶ৎ────
+            </div>
+
+            <p>
+                Made by someone.
+            </p>
+
+            <span>
+                Happy Birthday · 2026
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- SURPRISE MODAL -->
+
+    <div class="surprise-modal" id="surpriseModal">
+
+        <div class="modal-box">
+
+            <button
+                class="modal-close"
+                onclick="closeModal()"
+            >
+                ×
+            </button>
+
+            <div class="modal-icon">
+                🎂
+            </div>
+
+            <p>
+                HAPPY BIRTHDAY
+            </p>
+
+            <h2>
+                Keep
+                <span>smiling.</span>
+            </h2>
+
+            <div class="modal-line"></div>
+
+            <p class="modal-text">
+                Semoga setiap hari setelah hari ini
+                membawa sesuatu yang membuatmu
+                tersenyum lebih lebar.
+                <br><br>
+                Jangan berhenti bermimpi,
+                jangan berhenti percaya,
+                dan jangan pernah berhenti menjadi
+                dirimu sendiri.
+            </p>
+
+            <strong class="final-birthday">
+                Happy Birthday, Khalilah
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
